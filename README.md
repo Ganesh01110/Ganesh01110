@@ -31,12 +31,12 @@
 
 ## 👨‍💻 About Me
 
-- 🔭 Currently working on **Scalable Microservices & Agentic Applications**
-- 🛠️ Experienced in **Full Stack Development** with React, Node.js, and Spring Boot
-- 🏗️ Deep interest in **System Design** — Kafka, Redis, Load Balancing, Sharding
-- 🤖 Exploring **Agentic Development** and AI-powered workflows
-- 🎯 Passionate about building software that solves real-world problems
-- 📚 Always learning new things — currently diving into GraphQL & Distributed Systems
+- 🔭 Full Stack Developer at **[TechXPT](https://techxpt.com) (formerly Taksh Software)** — 1+ yr production delivery + 6-month internship
+- 🛠️ End-to-end engineering in **PHP/MySQL, React/Next.js, Node.js, and Java Spring Boot**
+- 🤖 **AI-Augmented Rapid Delivery** using **Antigravity & Claude** + **Automated E2E QA**
+- 🏗️ Deep interest in **System Design** — Kafka, Redis, Load Balancing, Relational Architecture
+- 🎓 **UGC NET Qualified** (Computer Science & Applications)
+- 🎯 Shipping real-world software across Healthcare, Hospitality, Education, Fleet & NGOs
 - 💼 Portfolio: [gamified-portfolio-one.vercel.app](https://gamified-portfolio-one.vercel.app/)
 - 📫 Reach me at: **ganeshsahu0108@gmail.com**
 
@@ -70,6 +70,10 @@
     <td align="center" width="90">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="50" height="50" alt="SQL" />
       <br>SQL
+    </td>
+    <td align="center" width="90">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" width="50" height="50" alt="PHP" />
+      <br>PHP
     </td>
   </tr>
 </table>
@@ -258,6 +262,20 @@
 
 ---
 
+## 🏢 Live Production & Client Systems (TechXPT)
+
+> Production PHP/MySQL platforms built end-to-end at **[TechXPT](https://techxpt.com) (formerly Taksh Software)** with AI-augmented workflows (**Antigravity & Claude**) and automated E2E QA.
+
+| Platform | Domain | Highlights |
+| :--- | :--- | :--- |
+| **🏥 Hospitex HMS** | [hospitex.techxpt.in](https://hospitex.techxpt.in) | 106 DB tables, 7+ role portals, granular Settings branding, dynamic CSS theme engine, A4 bin-packing Dompdf print engine, AB-PMJAY claims & role IP whitelisting. |
+| **🍽️ Rotiwala (Live Restaurant)** | [roti-wala.in](https://roti-wala.in/) | Real-life restaurant in Rayagada — live menu, QR scan, WhatsApp relay, walk-in thermal POS (COGS snapshotting), chef menu planner & Khata/P&L ledger. |
+| **🕊️ Vision Humanity NGO** | [thevisionhumanity.com](https://www.thevisionhumanity.com/) | **83.2% footprint reduction** (104.5 MB → 17.59 MB) via zero-dependency native cURL Google OAuth2, prepared SQL & multi-language Chalisa tracker. |
+| **🧪 Biswal PathoLab** | [biswalpatholab.com](https://biswalpatholab.com/) | Diagnostic lab system with keyboard-first inline batch result entry (`Tab`/`Enter` + Save All), appointments, billing & PDF reports. |
+| **🏫 EduManage Pro & TechXPT Suite** | [school.techxpt.in](https://school.techxpt.in) · [techxpt.com](https://techxpt.com) | Offline-first School ERP with **14-Suite E2E Automated QA (525/525 checks)**, plus **Hotel** ([hotel.techxpt.in](https://hotel.techxpt.in)), **PG** ([pg.techxpt.in](https://pg.techxpt.in)), **Transport** ([transport.techxpt.in](https://transport.techxpt.in)) & **Restaurant POS** ([restaurant.techxpt.in](https://restaurant.techxpt.in)). |
+
+---
+
 ## 🚀 Featured Projects
 
 <div align="left">
@@ -332,7 +350,7 @@
 [![View Repo](https://img.shields.io/badge/GitHub-View_Repo-181717?style=flat&logo=github&logoColor=white)](https://github.com/Ganesh01110/gamifiedPortfolio)
 
 **Tech Stack:**  
-![Next.js](https://img.shields.io/badge/Next.js_15-000000?style=flat&logo=next.js&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js_16-000000?style=flat&logo=next.js&logoColor=white)
 ![Phaser.js](https://img.shields.io/badge/Phaser.js-3B4EFF?style=flat&logo=phaser&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
@@ -340,7 +358,7 @@
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
 - 🕹️ **Full game engine** built on **Phaser.js 3.90+** with state machine monster AI and combat mechanics
-- 👔 **Dual mode** — a clean professional portfolio view AND a playable battle game in one app
+- 👔 **Dual mode** — a clean professional portfolio view (with scroll-driven torn-paper client wire & Laptop/Mobile UI snapshots) AND a playable battle game in one app
 - 🏆 **Reward system** — level completion reveals project "Knowledge Scrolls" with carousel mockups
 - 🏗️ **Infrastructure as Code** with **Terraform**, CI/CD via **GitHub Actions** + Snyk security scans
 - 🚀 Deployed on **Vercel** with automated pipeline
